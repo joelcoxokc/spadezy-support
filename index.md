@@ -1,3 +1,8 @@
+---
+layout: default
+title: Spadezy Support
+---
+
 # Spadezy Support
 
 Spadezy is the classic card game Spades for iPhone and iPad: no ads, no

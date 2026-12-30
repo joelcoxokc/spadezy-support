@@ -1,3 +1,8 @@
+---
+layout: default
+title: Spadezy Privacy Policy
+---
+
 # Spadezy Privacy Policy
 
 **Effective date: December 29, 2026**
